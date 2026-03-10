@@ -72,4 +72,11 @@ class GameResultServiceTests {
         assertEquals(2, res[1].id)
     }
 
+    @Test
+    fun test_deleteGameResult() {
+        service.deleteGameResult(2)
+
+        assertEquals(0, service.getGameResults().size)
+    }
+
 }
